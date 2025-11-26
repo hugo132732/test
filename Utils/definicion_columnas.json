@@ -1,0 +1,73 @@
+{
+    "num_": [
+        "Oficina Principal",
+        "Contrato",
+        "Contracte",
+        "ACUERDO"
+    ],
+    "str_": [
+        "Descripcion Contrapartida",
+        "Producto",
+        "Producte",
+        "Firma Autorizada",
+        "Firma Autoritz.",
+        "TIPO CTA",
+        "TIPO ACUERDO",
+        "TIPO RELACIÓN"
+    ],
+    "alphanumeric_": [
+        "IBAN ACUERDO"
+    ],
+    "importe_": [
+        "Posicion.+Mora",
+        "Limite",
+        "Inv.?Irregular",
+        "Mora",
+        "SALDO FECHA INDICADA",
+        "SALDO DISPUESTO",
+        "IMPORTE AMORTIZACION",
+        "LÍMITE CONCED. VIGENTE",
+        "IMPORTE.+"
+
+    ],
+    "importe_con_divisa_": [
+        "Saldo",
+        "Límite",
+        "Deuda Pendiente",
+        "Pendiente",
+        "Cartera Viva",
+        "Límite Financia.",
+        "Anticipado",
+        "Disponible",
+        "Concedido",
+        "Importe Vigente",
+        "Importe Inicial",
+        "Dispuesto",
+        "Límit",
+        "Disposat",
+        "Pendent Venciment",
+        "Deute Pendent,",
+        "Concedit"
+    ],
+    "interes_decimales": [
+        "TIPO INTERES",
+        "DIFERENCIAL",
+        "INTERESES.+"
+    ],
+    "date_": [
+        "F.+Apertura",
+        "F.+Vencimiento",
+        "Alta",
+        "Vencimien.",
+        "Cancel.",
+        "Vencimien.",
+        "Venciment.",
+        "FECHA.+"
+    ],
+    "currency_": [
+        "Divisa"
+    ]
+}
+
+
+

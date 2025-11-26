@@ -1,0 +1,1 @@
+from .scan_sabadell_auth_signs_table_parser import ScanSabadellAuthSignsTableParser

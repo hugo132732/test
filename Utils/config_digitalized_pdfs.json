@@ -1,0 +1,655 @@
+{
+    "table_settings_with_lines": {
+        "vertical_strategy": "lines",
+        "horizontal_strategy": "lines",
+        "explicit_vertical_lines": [],
+        "explicit_horizontal_lines": [],
+        "snap_tolerance": 3,
+        "join_tolerance": 3,
+        "edge_min_length": 3,
+        "min_words_vertical": 3,
+        "min_words_horizontal": 1,
+        "keep_blank_chars": false,
+        "text_tolerance": 3,
+        "text_x_tolerance": null,
+        "text_y_tolerance": null,
+        "intersection_tolerance": 3,
+        "intersection_x_tolerance": null,
+        "intersection_y_tolerance": null
+    },
+    "table_settings_without_lines": {
+        "vertical_strategy": "lines",
+        "horizontal_strategy": "lines",
+        "explicit_vertical_lines": [],
+        "explicit_horizontal_lines": [],
+        "snap_tolerance": 3,
+        "join_tolerance": 3,
+        "edge_min_length": 3,
+        "min_words_vertical": 3,
+        "min_words_horizontal": 1,
+        "keep_blank_chars": false,
+        "text_tolerance": 3,
+        "text_x_tolerance": null,
+        "text_y_tolerance": null,
+        "intersection_tolerance": 3,
+        "intersection_x_tolerance": null,
+        "intersection_y_tolerance": null
+    },
+    "_table_settings_without_lines": {
+        "vertical_strategy": "text",
+        "horizontal_strategy": "text",
+        "explicit_vertical_lines": [],
+        "explicit_horizontal_lines": [],
+        "snap_tolerance": 3,
+        "join_tolerance": 3,
+        "edge_min_length": 3,
+        "min_words_vertical": 3,
+        "min_words_horizontal": 1,
+        "keep_blank_chars": true,
+        "text_tolerance": 3,
+        "text_x_tolerance": 1.5,
+        "text_y_tolerance": 1.5,
+        "intersection_tolerance": 3,
+        "intersection_x_tolerance": null,
+        "intersection_y_tolerance": null
+    },
+    "table_word_delimiters": {
+		"BBVA": {
+			"detalle de contratos": {
+				"regex": "detalle de contratos",
+				"table_id": "detalle_de_contratos"
+			},
+			"oficina principal": {
+				"regex": "oficina principal",
+				"table_id": "detalle_de_contratos"
+			},
+			"oficina descripción": {
+				"regex": "oficina.*?descripción",
+				"table_id": "detalle_de_contratos"
+			},
+			"principal descripcion": {
+				"regex": "principal.*?descripción",
+				"table_id": "detalle_de_contratos"
+			},
+			"firmas autorizadas": {
+				"regex": "firmas autorizadas",
+				"table_id": "firmas_autorizadas"
+			},
+			"observaciones": {
+				"regex": "observaciones",
+				"table_id": "observaciones"
+			}
+		},
+		"SANTANDER|BSCH": {
+			"cuentas a la vista": {
+				"regex": "cuentas a la vista",
+				"table_id": "cuentas_a_la_vista"
+			},
+			"avales": {
+				"regex": "^avales",
+				"table_id": "avales"
+			},
+			"información de intervinientes": {
+				"regex": "información de intervinientes",
+				"table_id": "informacion_de_intervinientes"
+			},
+			"cuentas de crédito": {
+				"regex": "cuentas de crédito",
+				"table_id": "cuentas_de_credito"
+			},
+			"préstamos": {
+				"regex": "^préstamos",
+				"table_id": "prestamos"
+			},
+			"renta fija": {
+				"regex": "renta fija",
+				"table_id": "renta_fija"
+			},
+			"renta variable": {
+				"regex": "renta variable",
+				"table_id": "renta_variable"
+			},
+			"cartera de efectos": {
+				"regex": "cartera de efectos",
+				"table_id": "cartera_de_efectos"
+			},
+			"cuentas de ahorro": {
+				"regex": "cuentas de ahorro",
+				"table_id": "cuentas_de_ahorro"
+			},
+			"fondos de inversión": {
+				"regex": "fondos de inversión",
+				"table_id": "fondos_de_inversion"
+			},
+			"imposiciones a plazo": {
+				"regex": "imposiciones a plazo",
+				"table_id": "imposiciones_a_plazo"
+			},
+			"factoring": {
+				"regex": "^factoring",
+				"table_id": "factoring"
+			},
+			"confirming": {
+				"regex": "^confirming",
+				"table_id": "confirming"
+			},
+			"tarjetas de crédito": {
+				"regex": "tarjetas de crédito",
+				"table_id": "tarjetas_de_credito"
+			},
+			"líneas de descuento, anticipos de crédito con garantía de efectos comerciales, expedientes de cobro": {
+				"regex": "líneas de descuento, anticipos de crédito con garantía de efectos comerciales, expedientes de cobro",
+				"table_id": "lineas_de_descuento_anticipos_de_credito_con_garantia_de_efectos_comerciales_expedientes_de_cobro"
+			},
+			"líneas de tesorería": {
+				"regex": "líneas de tesorería",
+				"table_id": "lineas_de_tesoreria"
+			},
+			"derivados": {
+				"regex": "^derivados",
+				"table_id": "derivados"
+			}
+		},
+		"_SABADELL": {
+			"cuentas a la vista": {
+				"regex": "cuentas a la vista",
+				"table_id": "cuentas_a_la_vista"
+			},
+			"cuentas a plazo": {
+				"regex": "cuentas a plazo",
+				"table_id": "cuentas_a_plazo"
+			},
+			"crediglobal": {
+				"regex": "^crediglobal",
+				"table_id": "crediglobal"
+			},
+			"créditos": {
+				"regex": "^créditos",
+				"table_id": "creditos"
+			},
+			"avales": {
+				"regex": "^avales",
+				"table_id": "avales"
+			},
+			"tarjetas": {
+				"regex": "^tarjetas",
+				"table_id": "tarjetas"
+			},
+			"confirming": {
+				"regex": "^confirming",
+				"table_id": "confirming"
+			},
+			"garantías recibidas": {
+				"regex": "garantías recibidas",
+				"table_id": "garantias_recibidas"
+			},
+			"garantías prestadas": {
+				"regex": "garantías prestadas",
+				"table_id": "garantias_prestadas"
+			},
+			"activos financieros": {
+				"regex": "activos financieros",
+				"table_id": "activos_financieros"
+			},
+			"mercado doméstico": {
+				"regex": "mercado doméstico",
+				"table_id": "mercado_domestico"
+			},
+			"descuento comercial": {
+				"regex": "descuento comercial",
+				"table_id": "descuento_comercial"
+			},
+			"leasing": {
+				"regex": "^leasing",
+				"table_id": "leasing"
+			},
+			"factoring": {
+				"regex": "^factoring",
+				"table_id": "factoring"
+			},
+			"expediente de recuperación": {
+				"regex": "expediente de recuperación",
+				"table_id": "expediente_de_recuperación"
+			},
+			"firmas autorizadas": {
+				"regex": "firmas autorizadas",
+				"table_id": "firmas_autorizadas"
+			},
+			"seguros de cambio": {
+				"regex": "seguros de cambio",
+				"table_id": "seguros_de_cambio"
+			},
+			"préstamos": {
+				"regex": "^préstamos",
+				"table_id": "prestamos"
+			}
+		},
+		"SABADELL": {
+			"cuentas a la vista": {
+				"regex": "cuentas a la vista",
+				"table_id": "cuentas_a_la_vista"
+			},
+			"cuentas a plazo": {
+				"regex": "cuentas a plazo",
+				"table_id": "cuentas_a_plazo"
+			},
+			"préstamos": {
+				"regex": "^préstamos",
+				"table_id": "prestamos"
+			},
+			"garantías recibidas": {
+				"regex": "garantías recibidas",
+				"table_id": "garantias_recibidas"
+			},
+			"garantías prestadas": {
+				"regex": "garantías prestadas",
+				"table_id": "garantias_prestadas"
+			},
+			"crediglobal-linea de riesgo global para financiación y avales": {
+				"regex": "crediglobal-linea de riesgo global para financiación y avales",
+				"table_id": "crediglobal_linea_de_riesgo_global_para_financiacion_y_avales"
+			},
+			"avales": {
+				"regex": "^avales",
+				"table_id": "avales"
+			},
+			"confirming": {
+				"regex": "^confirming",
+				"table_id": "confirming"
+			},
+			"descuento comercial": {
+				"regex": "descuento comercial",
+				"table_id": "descuento_comercial"
+			},
+			"tarjetas de crédito/débito": {
+				"regex": "tarjetas de crédito/débito",
+				"table_id": "tarjetas_de_credito_debito"
+			},
+			"créditos": {
+				"regex": "^créditos",
+				"table_id": "creditos"
+			},
+			"activos financieros": {
+				"regex": "activos financieros",
+				"table_id": "activos_financieros"
+			},
+			"mercado doméstico": {
+				"regex": "mercado doméstico",
+				"table_id": "mercado_domestico"
+			},
+			"fondos de inversión del Grupo Banc Sabadell": {
+				"regex": "fondos de inversión del Grupo Banc Sabadell",
+				"table_id": "fondos_de_inversion_del_grupo_banc_sabadell"
+			},
+			"leasing": {
+				"regex": "^leasing",
+				"table_id": "leasing"
+			},
+			"operaciones acreedoras y descubiertos": {
+				"regex": "operaciones acreedoras y descubiertos",
+				"table_id": "operaciones_acreedoras_y_descubiertos"
+			},
+			"factoring": {
+				"regex": "^factoring",
+				"table_id": "factoring"
+			},
+			"seguros de cambio": {
+				"regex": "seguros de cambio",
+				"table_id": "seguros_de_cambio"
+			},
+			"expediente de recuperación": {
+				"regex": "expediente de recuperación",
+				"table_id": "expediente_de_recuperacion"
+			},
+			"internacional": {
+				"regex": "^internacional",
+				"table_id": "internacional"
+			},
+			"firmas autorizadas": {
+				"regex": "firmas autorizadas",
+				"table_id": "firmas_autorizadas"
+			}
+		},
+		"BANKIA": {
+			"confirming": {
+				"regex": "^confirming$",
+				"table_id": "confirming"
+			},
+			"cuentas corrientes / cuentas de ahorro / imposiciones a plazo": {
+				"regex": "cuentas corrientes / cuentas de ahorro / imposiciones a plazo",
+				"table_id": "cuentas_corrientes_cuentas_de_ahorro_imposiciones_a_plazo"
+			},
+			"cuentas de valores / fondos de inversión / planes de pensiones": {
+				"regex": "cuentas de valores / fondos de inversión / planes de pensiones",
+				"table_id": "cuentas_de_valores_fondos_de_inversion_planes_de_pensiones"
+			},
+			"derivados": {
+				"regex": "^derivados$",
+				"table_id": "derivados"
+			},
+			"factoring": {
+				"regex": "^factoring$",
+				"table_id": "factoring"
+			},
+			"leasing": {
+				"regex": "^leasing$",
+				"table_id": "leasing"
+			},
+			"líneas de aval, avales y garantías a favor de terceros": {
+				"regex": "líneas de aval, avales y garantías a favor de terceros",
+				"table_id": "lineas_de_aval_avales_y_garantias_a_favor_de_terceros"
+			},
+			"líneas de comercio exterior, financiación de importaciones, exportaciones": {
+				"regex": "líneas de comercio exterior, financiación de importaciones, exportaciones",
+				"table_id": "lineas_de_comercio_exterior_financiacion_de_importaciones_exportaciones"
+			},
+			"líneas de descuento": {
+				"regex": "líneas de descuento",
+				"table_id": "lineas_de_descuento_anticipos_de_credito_con_garantia_de_efectos_comerciales_expedientes_de_cobro"
+			},
+			"líneas de tesorería": {
+				"regex": "líneas de tesorería",
+				"table_id": "lineas_de_tesoreria"
+			},
+			"operaciones como fiador": {
+				"regex": "operaciones como fiador",
+				"table_id": "operaciones_como_fiador"
+			},
+			"otros activos en custodia o en depósito": {
+				"regex": "otros activos en custodia o en depósito",
+				"table_id": "otros_activos_en_custodia_o_en_deposito"
+			},
+			"préstamos, cuentas de crédito": {
+				"regex": "préstamos, cuentas de crédito",
+				"table_id": "prestamos_cuentas_de_credito"
+			},
+			"relación de personas autorizadas para el movimiento de fondos": {
+				"regex": "relación de personas autorizadas para el movimiento de fondos",
+				"table_id": "relacion_de_personas_autorizadas_para_el_movimiento_de_fondos"
+			},
+			"tarjetas de crédito": {
+				"regex": "tarjetas de crédito",
+				"table_id": "tarjetas_de_credito"
+			}
+		},
+		"ABANCA": {
+			"confirming": {
+				"regex": "confirming",
+				"table_id": "confirming"
+			},
+			"préstamos": {
+				"regex": "préstamos",
+				"table_id": "prestamos"
+			},
+			"ahorro vista": {
+				"regex": "ahorro vista",
+				"table_id": "ahorro_vista"
+			},
+			"multifinanciación": {
+				"regex": "^multifinanciación",
+				"table_id": "multifinanciacion"
+			},
+			"fondos de inversión": {
+				"regex": "fondos de inversión",
+				"table_id": "fondos_de_inversion"
+			},
+			"avales / líneas de avales": {
+				"regex": "avales / líneas de avales",
+				"table_id": "avales_lineas_de_avales"
+			},
+			"comercio_exterior": {
+				"regex": "comercio_exterior",
+				"table_id": "comercio_exterior"
+			},
+			"descuento comercial": {
+				"regex": "descuento comercial",
+				"table_id": "descuento_comercial"
+			},
+			"crédito en tarjetas": {
+				"regex": "crédito en tarjetas",
+				"table_id": "credito_en_tarjetas"
+			},
+			"comercio exterior": {
+				"regex": "comercio exterior",
+				"table_id": "comercio_exterior"
+			},
+			"factoring": {
+				"regex": "factoring",
+				"table_id": "factoring"
+			},
+			"leasing": {
+				"regex": "leasing",
+				"table_id": "leasing"
+			},
+			"ahorro plazo": {
+				"regex": "ahorro plazo",
+				"table_id": "ahorro_plazo"
+			},
+			"operaciones financieras": {
+				"regex": "operaciones financieras",
+				"table_id": "operaciones_financieras"
+			},
+			"gestión de cobro": {
+				"regex": "gestión de cobro",
+				"table_id": "gestion_de_cobro"
+			},
+			"depósitos de valores y empréstitos": {
+				"regex": "depósitos de valores y empréstitos",
+				"table_id": "depositos_de_valores_y_emprestitos"
+			},
+			"cta. corriente crédito": {
+				"regex": "cta. corriente crédito",
+				"table_id": "cta_corriente_credito"
+			},
+			"relación de autorizados": {
+				"regex": "relación de autorizados",
+				"table_id": "relacion_de_autorizados"
+			}
+		},
+		"BANKINTER": {
+			"cuentas corrientes": {
+				"regex": "cuentas corrientes",
+				"table_id": "cuentas_corrientes"
+			},
+			"avales": {
+				"regex": "avales",
+				"table_id": "avales"
+			},
+			"gip-factoring leasing": {
+				"regex": "gip-factoring leasing",
+				"table_id": "gip_factoring_leasing"
+			},
+			"financiacion": {
+				"regex": "financiacion",
+				"table_id": "financiacion"
+			},
+			"papel comercial-compromisos": {
+				"regex": "papel comercial-compromisos",
+				"table_id": "papel_comercial_compromisos"
+			},
+			"imposiciones plazo fijo": {
+				"regex": "imposiciones plazo fijo",
+				"table_id": "imposiciones_plazo_fijo"
+			},
+			"import-export": {
+				"regex": "import-export",
+				"table_id": "import_export"
+			},
+			"fondos": {
+				"regex": "^fondos",
+				"table_id": "fondos"
+			},
+			"valores": {
+				"regex": "^valores",
+				"table_id": "valores"
+			},
+			"r.f.internacional":{
+				"regex": "^r\\.f\\.internacional",
+				"table_id": "r_f_internacional"
+			},
+			"intermediacion":{
+				"regex": "^intermediaci[óo]n",
+				"table_id": "intermediacion"
+			},
+			"otra informacion": {
+				"regex": "otra informacion",
+				"table_id": "otra_informacion"
+			},
+			"cuentas canceladas en el año": {
+				"regex": "cuentas canceladas en el año",
+				"table_id": "cuentas_canceladas_en_el_anio"
+			}
+		},
+		"IBERCAJA": {
+			"cuentas corrientes y depositos a plazo": {
+				"regex": "cuentas corrientes y depositos a plazo",
+				"table_id": "ctacorrientes_depositosplazo"
+			},
+			"contratos de cobros": {
+				"regex": "contratos de cobros",
+				"table_id": "contratoscobro_pagos_nacional_internacional"
+			},
+			"leasing y renting": {
+				"regex": "leasing y renting",
+				"table_id": "leasing_renting"
+			},
+			"cartera de efectos y confirming": {
+				"regex": "cartera de efectos y confirming",
+				"table_id": "cartera_efectos_confirming"
+			},
+			"contratos de valores": {
+				"regex": "contratos de valores",
+				"table_id": "contrato_de_valores"
+			},
+			"factoring": {
+				"regex": "factoring",
+				"table_id": "factoring"
+			},
+			"creditos, prestamos y avales": {
+				"regex": "creditos, prestamos y avales",
+				"table_id": "creditos_prestamos_avales"
+			},
+			"informaciones de intervinientes": {
+				"regex": "informaciones de intervinientes",
+				"table_id": "informaciones_de_intervinientes"
+			}
+		},
+		"LA_CAIXA|CAIXABANK": {
+			"ahorro a plazo": {
+				"regex": "^ahorro a plazo",
+				"table_id": "ahorro_a_plazo"
+			},
+			"cartera gestionada": {
+				"regex": "^cartera gestionada",
+				"table_id": "cartera_gestionada"
+			},
+			"fondos inversión": {
+				"regex": "^fondos inversi(.|\\(cid:[0-9]{,3}\\))n",
+				"table_id": "fondos_inversion"
+			},
+			"comercio exterior": {
+				"regex": "^comercio exterior",
+				"table_id": "comercio_exterior"
+			},
+			"cuentas a la vista": {
+				"regex": "^cuentas a la vista",
+				"table_id": "cuentas_a_la_vista"
+			},
+			"cuentas de crédito": {
+				"regex": "^cuentas de cr(.|\\(cid:[0-9]{,3}\\))dito",
+				"table_id": "cuentas_de_credito"
+			},
+			"confirming": {
+				"regex": "^confirming",
+				"table_id": "confirming"
+			},
+			"derivados otc": {
+				"regex": "^derivados otc",
+				"table_id": "derivados_otc"
+			},
+			"descuento": {
+				"regex": "^descuento",
+				"table_id": "descuento"
+			},
+			"factoring": {
+				"regex": "^factoring",
+				"table_id": "factoring"
+			},
+			"hipotecas": {
+				"regex": "^hipotecas",
+				"table_id": "hipotecas"
+			},
+			"leasing": {
+				"regex": "^leasing",
+				"table_id": "leasing"
+			},
+			"líneas de riesgo": {
+				"regex": "^l(.|\\(cid:[0-9]{,3}\\))neas de riesgo",
+				"table_id": "lineas_de_riesgo"
+			},
+			"préstamos": {
+				"regex": "^pr(.|\\(cid:[0-9]{,3}\\))stamos",
+				"table_id": "prestamos"
+			},
+			"renta variable": {
+				"regex": "^renta variable",
+				"table_id": "renta_variable"
+			},
+			"renta fija ajena": {
+				"regex": "^renta fija ajena",
+				"table_id": "renta_fija_ajena"
+			},
+			"renting": {
+				"regex": "^renting",
+				"table_id": "renting"
+			},
+			"seguros de ahorro": {
+				"regex": "^seguros de ahorro",
+				"table_id": "seguros_de_ahorro"
+			},
+			"sindicados": {
+				"regex": "^sindicados",
+				"table_id": "sindicados"
+			},
+			"tarjetas": {
+				"regex": "^tarjetas",
+				"table_id": "tarjetas"
+			},
+			"avales/cred. doc.": {
+				"regex": "avales/cred. doc.",
+				"table_id": "avales_cred_doc"
+			},
+			"relación de personas con firma autorizada": {
+				"regex": "relaci(.|\\(cid:[0-9]{,3}\\))n de personas con firma autorizada",
+				"table_id": "relacion_de_personas_con_firma_autorizada"
+			},
+			"tabla_artificial_para_delimitar_fin_de_otras_tablas": {
+				"regex": "localidad y fecha",
+				"table_id": "tabla_artificial_para_delimitar_fin_de_otras_tablas"
+			}
+		}
+	},
+    "section_word_delimiters": {
+        "LA_CAIXA|CAIXABANK": {
+            "starter_to_section_info": {
+                "inversiones": {
+                    "id": "inversiones",
+                    "idx": 1
+                },
+                "financiación": {
+                    "id": "financiacion",
+                    "idx": 2
+                },
+                "contratos donde consta como avalador": {
+                    "id": "contratos_donde_consta_como_avalador",
+                    "idx": 3
+                },
+                "relación de personas con firma autorizada": {
+                    "id": "relacion_de_personas_con_firma_autorizada",
+                    "idx": 4
+                }
+            },
+            "stoppers": []
+        }
+    }
+}

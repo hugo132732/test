@@ -1,0 +1,5 @@
+# Ignore everything in this directory
+CARTAS/*
+CARTAS_BORJA/*
+# Except this file
+!.gitignore

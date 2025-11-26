@@ -1,0 +1,22 @@
+{
+  "connection": {
+    "url_orchestrator": "https://cloud.uipath.com",
+    "tenant": "kpmg",
+    "account_logical_name": "kpmgservice",
+    "organization_unit_id": "6692",
+    "grant_type": "refresh_token",
+    "client_id": "8DEv1AMNXczW3y4U15LL3jYf62jK93n5",
+    "refresh_token": "bTk7re5C1ijF7fx7dzW9u1h50s2Va9zsOKpsuw-ZnIm7G", "_comment": "es lo que se llama user Key en uipath"
+  },
+  "queue_names": {
+    "conexion_bajada": "080.01.KPMG.CCE_OCR",
+    "conexion_subida": "080.02.KPMG.CCE_ExtraccionDatos",
+    "conexion_fallo_NO_REINTENTAR": "080.00.KPMG.CCE_EXCEPCIONES"
+  },
+  "jobs": {
+    "step2": {
+      "robot_name": "Robot-Produccion3",
+      "package_name": "080.02.KPMG.CCE_ExtraccionDatos"
+    }
+  }
+}

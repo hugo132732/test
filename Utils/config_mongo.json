@@ -1,0 +1,12 @@
+{
+    "server": "172.21.10.124:27017",
+    "usr": "cvaliente",
+    "pwd":  "12345678",
+    "auth_source": "admin",
+    "database": "dev-kpmg",
+    "collection": "desarrollo",
+    "auth_mechanism": "SCRAM-SHA-256",
+    "unicode_decode_error_handler": "ignore"
+
+}
+

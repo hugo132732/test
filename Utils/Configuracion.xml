@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+
+    <ruta>./in/PDF/CCELETTER0270857_ABANCA.pdf</ruta>
+    <ruta_varios_pdf>./ejecutar_varios_pdf/</ruta_varios_pdf>
+    <ruta_salida>I:\\080.KPMG.CCE_CircularizacionBancos\\TXT\\</ruta_salida>
+    <verbose>False</verbose>
+    <guardar_secuencia_imgs>False</guardar_secuencia_imgs>
+    <usar_uipath>True</usar_uipath>
+    <habilitar_enderezar>True</habilitar_enderezar>
+    <borrar_cada>10</borrar_cada>
+    <intervalo_entre_ejecuciones>0</intervalo_entre_ejecuciones>
+    <tesseract_path>r'C:\Program Files (x86)\Tesseract-OCR\tesseract.exe'</tesseract_path>
+    <extraer_codigo_barras>True</extraer_codigo_barras>
+    <pintar_lineas>False</pintar_lineas>
+    <guardar_excel>True</guardar_excel>
+    <bancos>
+        <banco nombre ="bbva">
+                <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="thresholding" param="160"></transformacion>-->
+                <umbral_conf param="-1"></umbral_conf>
+                <anchura_tablas>0.55</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+                <altura_tablas>0.02</altura_tablas>
+                <altura_tablas_deteccion_celdas>60</altura_tablas_deteccion_celdas>
+                <anchura_tablas_deteccion_celdas>0.6</anchura_tablas_deteccion_celdas>
+                <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+                <ocr_cells_SUBTRACT_FROM_MEAN>-60</ocr_cells_SUBTRACT_FROM_MEAN> <!--- No se usa en bbva -->
+                <alargar_verticales_hasta_en_deteccion_tablas>35</alargar_verticales_hasta_en_deteccion_tablas>
+<!--                <alargar_verticales_hasta_en_deteccion_celdas>168</alargar_verticales_hasta_en_deteccion_celdas> &lt;!&ndash;- 168 es el alto de la cabecera Detalle de Contratos, para que alargue sin cortarla. No funciona porque hay 20 iteraciones asi que sigue alargando mucho. NO puedo quitar las iteraciones porque tendrá repercusiones &ndash;&gt;-->
+                <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+                <filas_por_encima_cabeceras>1</filas_por_encima_cabeceras>
+                <borrar_cuadricula>True</borrar_cuadricula>
+                <NO_buscar_tablas>True</NO_buscar_tablas>
+                <recortar_celdas_a_partir_de_cuadriculas>False</recortar_celdas_a_partir_de_cuadriculas>
+<!--                <dpi>500</dpi>-->
+<!--                <templates>-->
+<!--                    <template path="./templates/bbva01.png">-->
+<!--                        <transformacion nombre = "inverse_thresholding" param="80"></transformacion>-->
+<!--                    </template>-->
+<!--                    <template path="./templates/bbva02.png">-->
+<!--                        <transformacion nombre="thresholding" param="80"></transformacion>-->
+<!--                    </template>-->
+<!--                </templates>-->
+        </banco>
+        <banco nombre ="sabadell">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.2</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-20</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <borrar_cuadricula>True</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+            <recortar_celdas_a_partir_de_cuadriculas>False</recortar_celdas_a_partir_de_cuadriculas>
+        </banco>
+        <banco nombre ="santander|bsch">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="otsu_thresholding" param="0"></transformacion>-->
+<!--                <transformacion nombre="dilate" param="3"></transformacion>-->
+<!--                <transformacion nombre="erode" param="3"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.3</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.05</altura_tablas> <!--- si se quieren detectar tablas poner en 0.015 porque son muy pequeñas de altura -->
+            <get_contours_SUBTRACT_FROM_MEAN>-10</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+<!--                <tesseract_config>&#45;&#45;psm 3 -c preserve_interword_spaces=1 lang=eng+spa</tesseract_config>-->
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+<!--                <dpi>800</dpi>-->
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+            <recortar_celdas_a_partir_de_cuadriculas>False</recortar_celdas_a_partir_de_cuadriculas>
+        </banco>
+        <banco nombre ="bsch">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="otsu_thresholding" param="0"></transformacion>-->
+<!--                <transformacion nombre="dilate" param="3"></transformacion>-->
+<!--                <transformacion nombre="erode" param="3"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.3</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.05</altura_tablas> <!--- si se quieren detectar tablas poner en 0.015 porque son muy pequeñas de altura -->
+            <get_contours_SUBTRACT_FROM_MEAN>-10</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+<!--                <dpi>700</dpi>-->
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+            <recortar_celdas_a_partir_de_cuadriculas>False</recortar_celdas_a_partir_de_cuadriculas>
+        </banco>
+        <banco nombre ="bankinter">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="crop_width" param="0.04"></transformacion> &lt;!&ndash;- Indicar el porcentaje de imagen que se quiere recortar por los lados para evitar textos verticales &ndash;&gt;-->
+<!--                <transformacion nombre="crop_height" param="0.05"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.3</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>-20</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+<!--                <dpi>700</dpi>-->
+        </banco>
+        <banco nombre ="bankia">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="crop_width" param="0.13"></transformacion> &lt;!&ndash;- Indicar el porcentaje de imagen que se quiere recortar por los lados para evitar textos verticales &ndash;&gt;-->
+<!--                <transformacion nombre="crop_height" param="0.1"></transformacion> &lt;!&ndash; 0.18 es el ajuste perfecto pero hemos decidido no arriesgarse a perder lineas &ndash;&gt;-->
+<!--                <transformacion nombre="crop_left" param="0.07"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.02</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>50</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <filas_por_encima_cabeceras>0</filas_por_encima_cabeceras>
+            <borrar_cuadricula>True</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+        <banco nombre ="deutsche">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="dilate" param="1"></transformacion>-->
+<!--                <transformacion nombre="erode" param="1"></transformacion>-->
+<!--                <transformacion nombre="thresholding" param="135"></transformacion>-->
+            <transformacion nombre="crop_right_if_landscape" param="0.2"></transformacion> <!--- Indicar el porcentaje de imagen que se quiere recortar por los lados para evitar textos verticales -->
+            <transformacion nombre="crop_height" param="0.08"></transformacion>
+            <transformacion nombre="borrar_dashed_horizontal" param="0.01, 18"></transformacion>
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.08</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.3</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>-20</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>3</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+            <borrar_cuadricula>False</borrar_cuadricula>
+        </banco>
+        <banco nombre ="abanca">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="crop_width" param="0.15"></transformacion> &lt;!&ndash;- Indicar el porcentaje de imagen que se quiere recortar por los lados para evitar textos verticales &ndash;&gt;-->
+<!--                <transformacion nombre="crop_height" param="0.05"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.08</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>-20</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>3</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+        <banco nombre ="zzz">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="mean_thresholding" param="0"></transformacion>-->
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.02</altura_tablas>
+            <umbral_conf param="-1"></umbral_conf>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>50</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+            <borrar_cuadricula>False</borrar_cuadricula>
+        </banco>
+        <banco nombre ="kutxabank">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.6</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.02</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-20</get_contours_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>5</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 6 -c preserve_interword_spaces=1</tesseract_config>
+            <stopper_word>resumen de operaciones</stopper_word>
+            <filas_por_encima_cabeceras>0</filas_por_encima_cabeceras>
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+        <banco nombre ="la_caixa|caixabank">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.02</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <altura_tablas_deteccion_celdas>0.35</altura_tablas_deteccion_celdas>
+            <filas_por_encima_cabeceras>1</filas_por_encima_cabeceras>
+            <addBorder>False</addBorder>
+            <borrar_cuadricula>True</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+<!--            <recortar_celdas_a_partir_de_cuadriculas>True</recortar_celdas_a_partir_de_cuadriculas>-->
+<!--                <dpi>600</dpi>-->
+        </banco>
+        <banco nombre ="cajamar">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="otsu_thresholding" param="0"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.05</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-2</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>50</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 4 -c preserve_interword_spaces=1</tesseract_config>
+            <transformacion nombre="crop_width" param="0.01"></transformacion> <!--- Indicar el porcentaje de imagen que se quiere recortar por los lados para evitar textos verticales -->
+            <transformacion nombre="crop_height" param="0.01"></transformacion>
+            <filas_por_encima_cabeceras>0</filas_por_encima_cabeceras>
+            <borrar_cuadricula>False</borrar_cuadricula>
+<!--            <NO_buscar_tablas>True</NO_buscar_tablas>-->
+            <recortar_celdas_a_partir_de_cuadriculas>True</recortar_celdas_a_partir_de_cuadriculas>
+
+        </banco>
+        <banco nombre ="ibercaja">
+                <transformacion nombre="remove_noise" param="3"></transformacion>
+                <umbral_conf param="-1"></umbral_conf>
+                <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+                <altura_tablas>0.02</altura_tablas>
+                <get_contours_SUBTRACT_FROM_MEAN>-20</get_contours_SUBTRACT_FROM_MEAN>
+                <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+                <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+                <tesseract_config>--psm 6 -c preserve_interword_spaces=1</tesseract_config>
+                <borrar_cuadricula>False</borrar_cuadricula>
+                <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+        <banco nombre ="popular">
+                <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="otsu_thresholding" param="0"></transformacion>-->
+                <umbral_conf param="-1"></umbral_conf>
+                <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+                <altura_tablas>0.02</altura_tablas>
+                <get_contours_SUBTRACT_FROM_MEAN>-20</get_contours_SUBTRACT_FROM_MEAN>
+                <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+                <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+                <tesseract_config>--psm 6 -c preserve_interword_spaces=1</tesseract_config>
+                <borrar_cuadricula>False</borrar_cuadricula>
+                <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+
+        <banco nombre ="liberbank">
+
+        </banco>
+        <banco nombre ="societe generale">
+
+        </banco>
+        <banco nombre ="targobank">
+            <transformacion nombre="remove_noise" param="3"></transformacion>
+<!--                <transformacion nombre="otsu_thresholding" param="0"></transformacion>-->
+            <umbral_conf param="-1"></umbral_conf>
+            <anchura_tablas>0.8</anchura_tablas> <!--- especificar el porcentaje de la pagina que ocupa la anchura/altura de la tabla -->
+            <altura_tablas>0.02</altura_tablas>
+            <get_contours_SUBTRACT_FROM_MEAN>-20</get_contours_SUBTRACT_FROM_MEAN>
+            <ocr_cells_SUBTRACT_FROM_MEAN>250</ocr_cells_SUBTRACT_FROM_MEAN>
+            <alargar_verticales_hasta_en_deteccion_tablas>1</alargar_verticales_hasta_en_deteccion_tablas>
+            <tesseract_config>--psm 6 -c preserve_interword_spaces=1</tesseract_config>
+            <borrar_cuadricula>False</borrar_cuadricula>
+            <NO_buscar_tablas>True</NO_buscar_tablas>
+        </banco>
+        <banco nombre ="unicaja">
+
+        </banco>
+        <banco nombre ="novobanco">
+
+        </banco>
+    </bancos>
+</config>

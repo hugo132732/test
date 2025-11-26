@@ -1,0 +1,14 @@
+{
+    "santander|bsch": {
+        "prev_transforms": [
+            "change_to_Saldo_USD", "remove_previous_headers", "remove_TOTAL_row"
+        ],
+        "post_transforms": [
+
+        ],
+        "cuentas_a_la_vista": [],
+        "avales": [],
+        "cuentas_de_credito": [],
+        "intervinientes": []
+    }
+}

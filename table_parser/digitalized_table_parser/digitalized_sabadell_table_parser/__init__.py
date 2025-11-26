@@ -1,0 +1,1 @@
+from .dig_sabadell_auth_signs_table_parser import DigSabadellAuthSignsTableParser

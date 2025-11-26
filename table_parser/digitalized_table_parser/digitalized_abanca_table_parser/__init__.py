@@ -1,0 +1,2 @@
+from .dig_abanca_dep_val_emp_table_parser import DigAbancaDepValEmpTableParser
+from .dig_abanca_multifinanciacion_table_parser import DigAbancaMultifinanciacionTableParser

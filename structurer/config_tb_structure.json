@@ -1,0 +1,1135 @@
+{
+    "santander|bsch": {
+        "cuentas_a_la_vista": {
+          "table_name": "Cuentas a la Vista",
+          "col_name_to_info": {
+            "Denominación": {
+              "data_type": "string",
+              "regex": ".*",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": true,
+              "col_number": 0
+            },
+            "Núm. Cuenta": {
+                "data_type": "account_number",
+                "regex": "(:?[a-z]{2} *)?[0-9]{4} *[0-9]{4} *[0-9]{2} *[0-9]{10}",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 1
+            },
+            "Divisa": {
+                "data_type": "divisa",
+                "regex": "[A-Z]{3}",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 2
+            },
+            "Tipo de interés": {
+                "data_type": "currency",
+                "regex": "[0-9]{2},[0-9]{2}%",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 3
+            },
+            "Saldo_Divisa": {
+                "data_type": "importe",
+                "regex": "[0-9]+.[0-9]{2}",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 4
+            },
+            "Saldo_EUR": {
+                "data_type": "currency",
+                "regex": "[0-9]+.[0-9]{2}",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 5
+            }
+        }
+        },
+        "avales": {
+          "table_name": "Avales",
+          "col_name_to_info":{
+            "Denominación": {
+              "data_type": "string",
+              "regex": ".*",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": true,
+              "col_number": 0
+            },
+            "Núm. Cuenta": {
+                "data_type": "account_number",
+                "regex": "(:?[a-z]{2} *)?[0-9]{4} *[0-9]{4} *[0-9]{2} *[0-9]{10}",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 1
+            },
+            "Divisa": {
+                "data_type": "divisa",
+                "regex": "[A-Z]{3}",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 2
+            },
+            "Porc Comis.": {
+                "data_type": "percentage2",
+                "regex": "[0-9]{2},[0-9]{2}",
+                "is_optional": false,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 3
+            },
+            "Límite": {
+                "data_type": "importe",
+                "regex": "[0-9]+.[0-9]{2}",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 4
+            },
+            "Importe ejecutado": {
+                "data_type": "importe",
+                "regex": "[0-9]+.[0-9]{2}",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 5
+            },
+            "Riesgo de firma_divisa": {
+                "data_type": "importe",
+                "regex": "[0-9]+.[0-9]{2}",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 6
+            },
+            "Destinatario": {
+                "data_type": "string",
+                "regex": ".*",
+                "is_optional": true,
+                "is_single_line": true,
+                "is_multiline": false,
+                "col_number": 7
+            }
+          }
+        },
+        "cuentas_de_credito": {
+          "table_name": "Cuentas de Crédito",
+          "col_name_to_info": {
+            "Denominación": {
+              "data_type": "string",
+              "regex": ".*",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": true,
+              "col_number": 0
+            },
+            "Núm. Cuenta": {
+              "data_type": "account_number",
+              "regex": "(:?[a-z]{2} *)?[0-9]{4} *[0-9]{4} *[0-9]{2} *[0-9]{10}",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 1
+            },
+            "Divisa": {
+              "data_type": "divisa",
+              "regex": "[A-Z]{3}",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 2
+            },
+            "Fecha Vencto": {
+              "data_type": "fecha_guiones",
+              "regex": "[0-9]{2}-[0-9]{2}-[0-9]{4}-",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 3
+            },
+            "Tipo de interés": {
+              "data_type": "currency",
+              "regex": "[0-9]{2},[0-9]{2}%",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 4
+            },
+            "Límite": {
+              "data_type": "importe",
+              "regex": "[0-9]+.[0-9]{2}",
+              "is_optional": true,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 5
+            },
+            "Saldo_Divisa": {
+              "data_type": "importe",
+              "regex": "[0-9]+.[0-9]{2}",
+              "is_optional": true,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 6
+            },
+            "Saldo_EUR": {
+              "data_type": "currency",
+              "regex": "[0-9]+.[0-9]{2}",
+              "is_optional": true,
+              "is_single_line": true,
+              "is_multiline": false,
+              "col_number": 7
+            }
+          }
+        },
+        "intervinientes": {
+          "table_name": "Interviniente",
+          "col_name_to_info": {
+            "Interviniente": {
+              "data_type": "string",
+              "regex": ".*",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": true,
+              "col_number": 0
+            },
+            "Tipo de intervención": {
+              "data_type": "string",
+              "regex": ".*",
+              "is_optional": false,
+              "is_single_line": true,
+              "is_multiline": true,
+              "col_number": 0
+            }
+          }
+        }
+    },
+    "abanca": {
+      "ahorro_vista": {
+        "table_name": "Ahorro vista",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Saldo": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "F. Apertura": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          }
+        }
+      },
+      "ahorro_plazo": {
+        "table_name": "Ahorro plazo",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Saldo": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "F. Apertura": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          }
+        }
+      },
+      "cta_corriente_credito": {
+        "table_name": "Cta. Corriente Crédito",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Utilizado": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Aprox. Ren": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          },
+          "Vto. Fin": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 7
+          }
+        }
+      },
+      "prestamos": {
+        "table_name": "Prestamos",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Principal": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Deudor": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          }
+        }
+      },
+      "descuento_comercial": {
+        "table_name": "Descuento comercial",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9,.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Utilizado": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9,.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "factoring": {
+        "table_name": "Factoring",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "confirming": {
+        "table_name": "Confirming",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "multifinanciacion": {
+        "table_name": "Multifinanciación",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Producto": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          },
+          "F. Aprox. Ren": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 7
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 8
+          }
+        }
+      },
+      "credito_en_tarjetas": {
+        "table_name": "Crédito en tarjetas",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          }
+        }
+      },
+      "operaciones_financieras": {
+        "table_name": "Operaciones financieras",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Producto": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": true,
+            "col_number": 1
+          },
+          "Nominal": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Valor Liquidativo": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          }
+        }
+      },
+      "fondos_de_inversion": {
+        "table_name": "Fondos de inversión",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Producto": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Precio": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Nº Participaciones": {
+            "data_type": "number_with_2_decimals",
+            "regex": "[0-9.,]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "depositos_de_valores_y_emprestitos": {
+        "table_name": "Depósitos de valores y empréstitos",
+        "col_name_to_info": {
+          "depositante": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Producto/Emisor": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Precio": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Nº Títulos": {
+            "data_type": "integer",
+            "regex": "[0-9.,]+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Valor": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.,]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "gestion_de_cobro": {
+        "table_name": "Gestión de cobro",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Riesgo en curso": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          }
+        }
+      },
+      "leasing": {
+        "table_name": "Leasing",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Garantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Vto": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          }
+        }
+      },
+      "comercio_exterior": {
+        "table_name": "Comercio Exterior",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9.]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": true,
+            "col_number": 0
+          },
+          "Producto": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Ganrantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Saldo Utilizado": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": true,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 6
+          }
+        }
+      },
+      "avales_lineas_de_avales": {
+        "table_name": "Avales / líneas de avales",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9./]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Ganrantía": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Límite": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          },
+          "Saldo Dispuesto": {
+            "data_type": "monetary_amount_with_2_decimals_and_currency",
+            "regex": "[0-9.]+ .+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 3
+          },
+          "Relación": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 4
+          },
+          "F. Aper": {
+            "data_type": "date",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 5
+          }
+        }
+      },
+      "relacion_de_autorizados": {
+        "table_name": "Relación de autorizados",
+        "col_name_to_info": {
+          "Nº Contrato": {
+            "data_type": "string",
+            "regex": "[0-9./]+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 0
+          },
+          "Documento": {
+            "data_type": "id_document",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 1
+          },
+          "Nombre": {
+            "data_type": "string",
+            "regex": ".+",
+            "is_optional": false,
+            "is_single_line": true,
+            "is_multiline": false,
+            "col_number": 2
+          }
+        }
+      }
+    }
+}

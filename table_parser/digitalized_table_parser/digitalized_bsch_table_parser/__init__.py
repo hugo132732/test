@@ -1,0 +1,1 @@
+from .dig_bsch_avales_table_parser import DigBschAvalesTableParser

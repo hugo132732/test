@@ -1,0 +1,6 @@
+from .scanned_sabadell_table_parser import ScanSabadellAuthSignsTableParser
+from .scan_table_parser import ScanTableParser
+from .scan_zigzag_table_parser import ScanZigzagTableParser
+from .scanned_bsch_table_parser import ScanBschAvalesTableParser
+from .scan_table_parser_by_coords import ScanTableParseByCoords
+from .scanned_abanca_table_parser import ScanAbancaDepValEmpTableParser, ScanAbancaMultifinanciacionTableParser

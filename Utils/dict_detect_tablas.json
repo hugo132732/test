@@ -1,0 +1,211 @@
+{
+  "section_word_delimiters": {
+        "la_caixa|caixabank": {
+            "starter_to_section_info": {
+                "inversiones": {
+                    "id": "inversiones",
+                    "idx": 1
+                },
+                "financiación": {
+                    "id": "financiacion",
+                    "idx": 2
+                },
+                "contratos donde consta como avalador": {
+                    "id": "contratos_donde_consta_como_avalador",
+                    "idx": 3
+                },
+                "relación de personas con firma autorizada": {
+                    "id": "relacion_de_personas_con_firma_autorizada",
+                    "idx": 4
+                }
+            },
+            "stoppers": []
+        }
+    },
+  "bbva": {
+    "starter_to_table_id": {
+      "oficina principal": "detalle_de_contratos",
+      "oficina descripción": "detalle_de_contratos",
+      "firmas autorizadas": "firmas_autorizadas",
+      "observaciones": "observaciones"
+    },
+    "stoppers": []
+  },
+  "la_caixa|caixabank": {
+    "starter_to_table_id": {
+      "ahorro a plazo": "ahorro_a_plazo",
+      "cartera gestionada": "cartera_gestionada",
+      "fondos inversión": "fondos_inversion",
+      "comercio exterior": "comercio_exterior",
+      "cuentas a la vista": "cuentas_a_la_vista",
+      "cuentas de crédito": "cuentas_de_credito",
+      "confirming": "confirming",
+      "derivados otc": "derivados_otc",
+      "descuento": "descuento",
+      "factoring": "factoring",
+      "hipotecas": "hipotecas",
+      "leasing": "leasing",
+      "líneas de riesgo": "lineas_de_riesgo",
+      "préstamos": "prestamos",
+      "renta variable": "renta_variable",
+      "renta fija ajena": "renta_fija_ajena",
+      "renting": "renting",
+      "seguros de ahorro": "seguros_de_ahorro",
+      "sindicados": "sindicados",
+      "tarjetas": "tarjetas",
+      "avales/cred. doc.": "avales_cred_doc",
+      "relación de personas con firma autorizada": "relacion_de_personas_con_firma_autorizada",
+      "tabla_artificial_para_delimitar_fin_de_otras_tablas": "localidad y fecha"
+    },
+    "stoppers": []
+  },
+  "deutsche": {},
+  "cajamar": {},
+  "popular": {},
+  "santander|bsch": {
+      "starter_to_table_id": {
+          "^cuentas a la vista": "cuentas_a_la_vista",
+          "^avales": "avales",
+          "^interviniente": "informacion_de_intervinientes",
+          "cuentas de crédito": "cuentas_de_credito",
+          "^pr[ée]stamos": "prestamos",
+          "^renta fija": "renta_fija",
+          "renta variable": "renta_variable",
+          "cartera de efectos": "cartera_de_efectos",
+          "^cuentas de ahorro": "cuentas_de_ahorro",
+          "fondos de inversión": "fondos_de_inversion",
+          "imposiciones a plazo": "imposiciones_a_plazo",
+          "^factoring": "factoring",
+          "^confirming": "confirming",
+          "tarjetas de crédito": "tarjetas_de_credito",
+          "líneas de descuento": "lineas_de_descuento_anticipos_de_credito_con_garantia_de_efectos_comerciales_expedientes_de_cobro",
+          "líneas de tesorería": "lineas_de_tesoreria",
+          "^derivados": "derivados"
+      },
+      "stoppers": []
+  },
+  "sabadell": {
+    "starter_to_table_id": {
+        "cuentas a la vista": "cuentas_a_la_vista",
+        "cuentas a plazo": "cuentas_a_plazo",
+        "^préstamos": "prestamos",
+        "garantías recibidas": "garantias_recibidas",
+        "garantías prestadas": "garantias_prestadas",
+        "crediglobal-linea de riesgo global para financiación y avales": "crediglobal_linea_de_riesgo_global_para_financiacion_y_avales",
+        "^crediglobal": "crediglobal_linea_de_riesgo_global_para_financiacion_y_avales",
+        "^avales[^0-9a-zñáéíóú]": "avales",
+        "^confirming": "confirming",
+        "descuento comercial": "descuento_comercial",
+        "tarjetas de crédito/débito": "tarjetas_de_credito_debito",
+        "^créditos": "creditos",
+        "activos financieros": "activos_financieros",
+        "mercado doméstico": "mercado_domestico",
+        "fondos de inversión del Grupo Banc Sabadell": "fondos_de_inversion_del_grupo_banc_sabadell",
+        "^leasing": "leasing",
+        "operaciones acreedoras y descubiertos": "operaciones_acreedoras_y_descubiertos",
+        "^factoring": "factoring",
+        "seguros de cambio": "seguros_de_cambio",
+        "expediente de recuperación": "expediente_de_recuperacion",
+        "^internacional": "internacional",
+        "firmas autorizadas": "firmas_autorizadas",
+        "^banco de sabadell.? s.?a.?": "tabla_artificial_para_delimitar_fin_de_otras_tablas"
+    },
+    "stoppers": []
+  },
+  "bankia": {
+    "starter_to_table_id": {
+      "Cuentas corrientes":"cuentas_corrientes_cuentas_de_ahorro_imposiciones_a_plazo",
+      "Cuentas de valores":"cuentas_de_valores_fondos_de_inversion_planes_de_pensiones",
+      "Otros activos":"otros_activos_en_custodia_o_en_deposito",
+      "^Préstamos cuentas":"prestamos_cuentas_de_credito",
+      "^Leasing$":"leasing",
+      "^Factoring$":"factoring",
+      "^Confirming$":"confirming",
+      "Tarjetas de crédito":"tarjetas_de_credito",
+      "Líneas de descuento":"lineas_de_descuento_anticipos_de_credito_con_garantia_de_efectos_comerciales_expedientes_de_cobro",
+      "Líneas de comercio":"lineas_de_comercio_exterior_financiacion_de_importaciones_exportaciones",
+      "Líneas de aval":"lineas_de_aval_avales_y_garantias_a_favor_de_terceros",
+      "Líneas de tesorería":"lineas_de_tesoreria",
+      "^Derivados$":"derivados",
+      "Operaciones como fiador": "operaciones_como_fiador",
+      "Relación de personas autorizadas": "relacion_de_personas_autorizadas_para_el_movimiento_de_fondos"
+    },
+    "stoppers": []
+  },
+  "bankinter": {
+            "starter_to_table_id": {
+                "cuentas corrientes": "cuentas_corrientes",
+                "avales": "avales",
+                "gip-factoring leasing": "gip_factoring_leasing",
+                "financiacion": "financiacion",
+                "papel comercial-compromisos": "papel_comercial_compromisos",
+                "imposiciones plazo fijo": "imposiciones_plazo_fijo",
+                "import-export": "import_export",
+                "^fondos": "fondos",
+                "^valores": "valores",
+                "^r[,. ]?f[,. ]?internacional": "r_f_internacional",
+                "^intermediaci[óo]n": "intermediacion",
+                "otra informacion": "otra_informacion",
+                "cuentas canceladas en el año": "cuentas_canceladas_en_el_anio"
+            },
+            "stoppers": []
+        },
+  "ibercaja": {
+     "starter_to_table_id": {
+       "cuentas corrientes y depositos a plazo": "ctacorrientes_depositosplazo",
+       "contratos de cobros": "contratoscobro_pagos_nacional_internacional",
+       "leasing y renting": "leasing_renting",
+       "cartera de efectos y confirming": "cartera_efectos_confirming",
+       "contratos de valores": "contrato_de_valores",
+       "factoring": "factoring",
+       "creditos, prestamos y avales": "creditos_prestamos_avales",
+       "informaciones de intervinientes": "informaciones_de_intervinientes"
+     },
+    "stoppers": []
+  },
+  "kutxabank": {
+    "starter_to_table_id": ["Listado de cuentas", "^Avales", "Depósitos", "Confirming", "Sindicados", "Leasing", "Med/Pago tarjetas", "^Préstamos", "Tarjetas canceladas", "Cuentas canceladas", "^Cartera"],
+    "stoppers": []
+  },
+  "abanca": {
+    "starter_to_table_id": {
+    "Avales /? líneas de avales":"avales_lineas_de_avales",
+    "Descuento Comercial":"descuento_comercial",
+    "Operaciones Financieras":"operaciones_financieras",
+    "Confirming":"confirming",
+    "^Préstamos":"prestamos",
+    "Ahorro vista":"ahorro_vista",
+    "Ahorro plazo": "ahorro_plazo",
+    "^Multifinanciación":"multifinanciacion",
+    "Relación de autorizados": "relacion_de_autorizados",
+    "Factoring": "factoring",
+    "Cta. Corriente Crédito": "cta_corriente_credito",
+    "depósitos de valores y empréstitos": "depositos_de_valores_y_emprestitos",
+    "leasing": "leasing",
+    "gestión de cobro": "gestion_de_cobro",
+    "Crédito en tarjetas": "credito_en_tarjetas"
+    },
+    "stoppers": []
+  },
+  "unicaja": {
+    "starter_to_table_id": ["CUENTA CORRIENTE", "OPERACIONES SINDICADAS", "AVALES", "CRÉDITO EN CTA CTE", "PRÉSTAMOS", "GESTIÓN", "DESCUENTO COMERCIAL", "GARANTÍAS", "IMPOSICIONES", "CRÉDITO EN TARJETA"],
+    "stoppers": []
+  },
+  "targobank": {
+    "starter_to_table_id": ["SALDO DE CUENTAS", "PERSONAS CON FIRMA AUTORIZADA", "FINANCIACIÓN CONCEDIDA", "INTERESES", "LÍMITES", "AVALES", "TARJETAS", "GARANTÍAS"],
+    "stoppers": []
+  },
+  "novobanco": {
+    "starter_to_table_id": ["CUENTA CORRIENTE", "LÍNEA DE AVAL", "AVALES", "FIRMAS AUTORIZADAS", "CUENTA CRÉDITO", "PRÉSTAMO", "LEASING", "CONFIRMING", "CUENTAS CANCELADAS"],
+    "stoppers": []
+  },
+  "socciete generale": {
+    "starter_to_table_id": ["CUENTAS CORRIENTES", "IMPOSICIONES", "CRÉDITO", "PÓLIZAS", "RIESGO", "VALORES", "EFECTOS FINANCIEROS", "FIRMA AUTORIZADA", "OPERACIONES", "CUENTAS SIN SALDO", "OPERACIONES"],
+    "stoppers": []
+  },
+  "liberbank": {
+    "starter_to_table_id": ["PRÉSTAMOS", "POSICIONES", "CRÉDITOS", "AVALES", "DEPÓSITOS DE VALORES", "CUENTAS EN DIVISAS", "POSICIONES PASIVAS", "CARTERA DE EFECTOS", "EFECTOS PENDIENTES", "FACTORING SIN RECURSO", "FACTORING", "COMERCIO EXTERIOR", "CONFIRMING", "INTERVINIENTES", "PLANES DE PENSIONES"],
+    "stoppers": []
+  }
+}
+

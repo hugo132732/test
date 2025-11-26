@@ -1,0 +1,2 @@
+from .scan_abanca_dep_val_emp_table_parser import ScanAbancaDepValEmpTableParser
+from .scan_abanca_multifinanciacion_table_parser import ScanAbancaMultifinanciacionTableParser

@@ -1,0 +1,7 @@
+from .digitalized_sabadell_table_parser import DigSabadellAuthSignsTableParser
+from .dig_table_parser import DigTableParser
+from .dig_zigzag_table_parser import DigZigzagTableParser
+from .digitalized_bsch_table_parser import DigBschAvalesTableParser
+from .dig_table_parser_by_coords import DigTableParseByCoords
+from .digitalized_abanca_table_parser import DigAbancaDepValEmpTableParser, DigAbancaMultifinanciacionTableParser
+from .dig_duplicated_chars_table_parser import DigDuplicatedCharsTableParser

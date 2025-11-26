@@ -1,0 +1,8 @@
+{
+    "host_nodes": ["https://elasticsearch.oesia.com"],
+    "user":  "robot",
+    "password": "X^J<cm!fdt",
+    "index": "kpmg_bancos_{}",
+    "project_name": "kpmg_bancos"
+}
+

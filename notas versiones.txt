@@ -1,0 +1,4 @@
+invoice_parser_v2 puede procesar todos los ficheros de una carpeta
+invoice_parser_v3 coge la ruta local definida en el xml. Después de crear v4, seguí trabajando en v3 en el template matching. Yo creo que no servía de nada
+invoice_parser_v4 coge la ruta del orquestador, y ya solo hará un pdf cada vez
+invoice_parser_v5 nace de v4 con el orquestador funcionando, y añadimos la funcionalidad de las tablas.
